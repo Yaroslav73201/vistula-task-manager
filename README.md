@@ -43,6 +43,12 @@ The application uses a Supabase PostgreSQL database with a table named `tasks`.
 
 ## Team Collaboration
 
-Incoming Pull Request: To be added.
+### Incoming Pull Request
+https://github.com/Pagiloy46/vistula-task-manager/pull/1
 
-Outgoing Pull Request: To be added.
+### Outgoing Pull Request
+https://github.com/Yaroslav73201/vistula-task-manager/pull/1
+
+### Contributor
+- Student ID: 73201
+- GitHub: Pagiloy46
